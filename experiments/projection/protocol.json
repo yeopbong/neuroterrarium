@@ -1,0 +1,41 @@
+{
+  "id": "projection-dev-20261213-b",
+  "purpose": "Descriptive full-graph development probe. No model selection, formal evaluation, retuning or inference about biological selectivity.",
+  "profile": "shiu-v783-full",
+  "seeds": [
+    81136001,
+    81136002,
+    81136003
+  ],
+  "neural_repeats": 1,
+  "neural_seed": "First uint32 from vision-dec/probe per environment. Identical initial PCG64 streams across conditions and arms.",
+  "cases": [
+    "stationary",
+    "tangential",
+    "contraction",
+    "expansion"
+  ],
+  "arms": [
+    "legacy",
+    "net_growth"
+  ],
+  "baseline_windows": 5,
+  "post_windows": 40,
+  "neural_steps": 200,
+  "action_seconds": 0.02,
+  "neural_seconds": 0.0001,
+  "scene": "Random orientation and bearing, initial radius 1.2\u20132, distance 9.5\u201316, growth or tangential speed 2.5\u20135.5, contraction removes 80% of the radius. One fly, no food, one nonphysical shadow. Same initial scene and externally commanded stimulus for each pair. At 0.10 s set the prescribed velocity or growth before advancing World. Its first motion is visible at 0.12 s. The body moves from the first window using its own neural readout. All other world differences arise through feedback.",
+  "candidate": "Only thin LC4 and LPLC2 injection events with the same uniform draws to the lower rate defined by net_growth_hz. Tonic DNa02 at 15 Hz and all other defaults unchanged.",
+  "reaction": "First escape drive at least 0.5 and 0.2 above the five-window pre-event mean. Report simulation seconds relative to the 0.10 s command, including a possible zero. Retain no-response separately. Spontaneous activity can qualify.",
+  "statistics": "Each arm uses its own continuous 0.9 s run from rest. Post-command totals and means cover the last 0.8 s. Path is the sum of 20 ms endpoint displacements. GF rates use summed GF spikes divided by cell count and post duration. Compare changes within each paired scene. No confidence interval or population claim.",
+  "budget": {
+    "max_wall_seconds": 480,
+    "min_initial_available_bytes": 3221225472,
+    "min_running_available_bytes": 1610612736,
+    "max_rss_bytes": 2147483648,
+    "min_free_bytes": 10737418240,
+    "threads": 1,
+    "max_episodes": 24,
+    "max_action_windows": 1080
+  }
+}

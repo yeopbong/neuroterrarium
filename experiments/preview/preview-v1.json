@@ -1,0 +1,2903 @@
+{
+  "schema": "neuroterrarium.preview.v1",
+  "split": "dev",
+  "model_manifest_sha256": "de26cab314ac91685d21fff49b926d8290323df7883b453297809d55720b111c",
+  "source_sha256": {
+    "probe.py": "8c9a42599bc934306df0e3ddcfefad907d6bd1a889e03d16f305e98aa2b86603",
+    "world.py": "6150cf8af614c2f9b74b544c2077a91599b3ad8e85991de8d969fac1e3486c8a",
+    "controllers.py": "d401493d8965dbb9fada08e84d8e3edc38e430e857450a68ef273b7d5b749923",
+    "runtime.py": "e45ba838fcb3fd661be6a88bb26e6c7364c5a422823f22ff71ab1499738af34f"
+  },
+  "seeds": [
+    440091,
+    440092,
+    440093,
+    440094
+  ],
+  "action_seconds": 0.02,
+  "preview_windows": 6,
+  "closed_loop_windows": 244,
+  "deterministic": true,
+  "models": [
+    {
+      "model": "feedforward-101",
+      "architecture": "feedforward",
+      "training_seed": 101,
+      "weights_sha256": "f2f1a61f9ebf69b9b9729adc13d44ac115e197fb3026969e1d540afb12344cc5",
+      "pairs": [
+        {
+          "seed": 440091,
+          "occluded_observation_sha256": "683d63eee20c1ec958ea26b4db9b2b48b76500ce9ae93eb19860e6c01c5c2ca3",
+          "signed_turn": 0.0,
+          "food_delta": 0.0,
+          "negative": {
+            "preview_chemical": [
+              0.3405188322067261,
+              0.3148674964904785,
+              0.2997039556503296,
+              0.3231421411037445
+            ],
+            "retain": {
+              "first_action": [
+                0.38348591327667236,
+                -0.936985969543457,
+                0.06996098160743713,
+                0.5107067823410034
+              ],
+              "actions_sha256": "a1ed0a2c3f05042dda4da3608ac4c14c3954e884862fbb788c4a4500fed95762",
+              "recovery_window": 18,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            },
+            "reset": {
+              "first_action": [
+                0.38348591327667236,
+                -0.936985969543457,
+                0.06996098160743713,
+                0.5107067823410034
+              ],
+              "actions_sha256": "a1ed0a2c3f05042dda4da3608ac4c14c3954e884862fbb788c4a4500fed95762",
+              "recovery_window": 18,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            }
+          },
+          "positive": {
+            "preview_chemical": [
+              0.3405188322067261,
+              0.3231421411037445,
+              0.2997039556503296,
+              0.3148674964904785
+            ],
+            "retain": {
+              "first_action": [
+                0.38348591327667236,
+                -0.936985969543457,
+                0.06996098160743713,
+                0.5107067823410034
+              ],
+              "actions_sha256": "9e7dac94f0259c87ed373aaa9115ab1d6b2c285e70c129ce834385d77d9f1320",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            },
+            "reset": {
+              "first_action": [
+                0.38348591327667236,
+                -0.936985969543457,
+                0.06996098160743713,
+                0.5107067823410034
+              ],
+              "actions_sha256": "9e7dac94f0259c87ed373aaa9115ab1d6b2c285e70c129ce834385d77d9f1320",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            }
+          }
+        },
+        {
+          "seed": 440092,
+          "occluded_observation_sha256": "683d63eee20c1ec958ea26b4db9b2b48b76500ce9ae93eb19860e6c01c5c2ca3",
+          "signed_turn": 0.0,
+          "food_delta": 0.0,
+          "negative": {
+            "preview_chemical": [
+              0.3448933959007263,
+              0.3193182349205017,
+              0.30402347445487976,
+              0.32731837034225464
+            ],
+            "retain": {
+              "first_action": [
+                0.38348591327667236,
+                -0.936985969543457,
+                0.06996098160743713,
+                0.5107067823410034
+              ],
+              "actions_sha256": "8f5602b5b7e6425ae5599deaf05353649d9c06ceec1a2f55a8a6269006b0497b",
+              "recovery_window": 20,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            },
+            "reset": {
+              "first_action": [
+                0.38348591327667236,
+                -0.936985969543457,
+                0.06996098160743713,
+                0.5107067823410034
+              ],
+              "actions_sha256": "8f5602b5b7e6425ae5599deaf05353649d9c06ceec1a2f55a8a6269006b0497b",
+              "recovery_window": 20,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            }
+          },
+          "positive": {
+            "preview_chemical": [
+              0.3448933959007263,
+              0.32731837034225464,
+              0.30402347445487976,
+              0.3193182349205017
+            ],
+            "retain": {
+              "first_action": [
+                0.38348591327667236,
+                -0.936985969543457,
+                0.06996098160743713,
+                0.5107067823410034
+              ],
+              "actions_sha256": "9e7dac94f0259c87ed373aaa9115ab1d6b2c285e70c129ce834385d77d9f1320",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            },
+            "reset": {
+              "first_action": [
+                0.38348591327667236,
+                -0.936985969543457,
+                0.06996098160743713,
+                0.5107067823410034
+              ],
+              "actions_sha256": "9e7dac94f0259c87ed373aaa9115ab1d6b2c285e70c129ce834385d77d9f1320",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            }
+          }
+        },
+        {
+          "seed": 440093,
+          "occluded_observation_sha256": "683d63eee20c1ec958ea26b4db9b2b48b76500ce9ae93eb19860e6c01c5c2ca3",
+          "signed_turn": 0.0,
+          "food_delta": 0.0,
+          "negative": {
+            "preview_chemical": [
+              0.338242769241333,
+              0.3132500648498535,
+              0.2971169948577881,
+              0.31985732913017273
+            ],
+            "retain": {
+              "first_action": [
+                0.38348591327667236,
+                -0.936985969543457,
+                0.06996098160743713,
+                0.5107067823410034
+              ],
+              "actions_sha256": "84f93fb4844075c458e567e81c487a70de97370f01641e6abde34fd1d84a6e66",
+              "recovery_window": 25,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            },
+            "reset": {
+              "first_action": [
+                0.38348591327667236,
+                -0.936985969543457,
+                0.06996098160743713,
+                0.5107067823410034
+              ],
+              "actions_sha256": "84f93fb4844075c458e567e81c487a70de97370f01641e6abde34fd1d84a6e66",
+              "recovery_window": 25,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            }
+          },
+          "positive": {
+            "preview_chemical": [
+              0.338242769241333,
+              0.31985732913017273,
+              0.2971169948577881,
+              0.3132500648498535
+            ],
+            "retain": {
+              "first_action": [
+                0.38348591327667236,
+                -0.936985969543457,
+                0.06996098160743713,
+                0.5107067823410034
+              ],
+              "actions_sha256": "9e7dac94f0259c87ed373aaa9115ab1d6b2c285e70c129ce834385d77d9f1320",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            },
+            "reset": {
+              "first_action": [
+                0.38348591327667236,
+                -0.936985969543457,
+                0.06996098160743713,
+                0.5107067823410034
+              ],
+              "actions_sha256": "9e7dac94f0259c87ed373aaa9115ab1d6b2c285e70c129ce834385d77d9f1320",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            }
+          }
+        },
+        {
+          "seed": 440094,
+          "occluded_observation_sha256": "683d63eee20c1ec958ea26b4db9b2b48b76500ce9ae93eb19860e6c01c5c2ca3",
+          "signed_turn": 0.0,
+          "food_delta": 0.0,
+          "negative": {
+            "preview_chemical": [
+              0.3412169814109802,
+              0.3163468539714813,
+              0.3000355064868927,
+              0.3226039409637451
+            ],
+            "retain": {
+              "first_action": [
+                0.38348591327667236,
+                -0.936985969543457,
+                0.06996098160743713,
+                0.5107067823410034
+              ],
+              "actions_sha256": "8ef9fbd3fa2688caced441a3b074e6f0a21aed4edc457b52f35dc8090d0ea90d",
+              "recovery_window": 27,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            },
+            "reset": {
+              "first_action": [
+                0.38348591327667236,
+                -0.936985969543457,
+                0.06996098160743713,
+                0.5107067823410034
+              ],
+              "actions_sha256": "8ef9fbd3fa2688caced441a3b074e6f0a21aed4edc457b52f35dc8090d0ea90d",
+              "recovery_window": 27,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            }
+          },
+          "positive": {
+            "preview_chemical": [
+              0.3412169814109802,
+              0.3226039409637451,
+              0.3000355064868927,
+              0.3163468539714813
+            ],
+            "retain": {
+              "first_action": [
+                0.38348591327667236,
+                -0.936985969543457,
+                0.06996098160743713,
+                0.5107067823410034
+              ],
+              "actions_sha256": "9e7dac94f0259c87ed373aaa9115ab1d6b2c285e70c129ce834385d77d9f1320",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            },
+            "reset": {
+              "first_action": [
+                0.38348591327667236,
+                -0.936985969543457,
+                0.06996098160743713,
+                0.5107067823410034
+              ],
+              "actions_sha256": "9e7dac94f0259c87ed373aaa9115ab1d6b2c285e70c129ce834385d77d9f1320",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "model": "feedforward-202",
+      "architecture": "feedforward",
+      "training_seed": 202,
+      "weights_sha256": "14e9a82f4ab773a5d0d37897558fc4ec45af333769d723c5b7811d2411744fa7",
+      "pairs": [
+        {
+          "seed": 440091,
+          "occluded_observation_sha256": "683d63eee20c1ec958ea26b4db9b2b48b76500ce9ae93eb19860e6c01c5c2ca3",
+          "signed_turn": 0.0,
+          "food_delta": 0.0,
+          "negative": {
+            "preview_chemical": [
+              0.3405188322067261,
+              0.3148674964904785,
+              0.2997039556503296,
+              0.3231421411037445
+            ],
+            "retain": {
+              "first_action": [
+                0.4035796523094177,
+                -0.9800331592559814,
+                0.08479855209589005,
+                0.8483009338378906
+              ],
+              "actions_sha256": "ba6516fea8c911c646a1272a72b0d175a8e61e42467839009bafe6d3f656df62",
+              "recovery_window": 16,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            },
+            "reset": {
+              "first_action": [
+                0.4035796523094177,
+                -0.9800331592559814,
+                0.08479855209589005,
+                0.8483009338378906
+              ],
+              "actions_sha256": "ba6516fea8c911c646a1272a72b0d175a8e61e42467839009bafe6d3f656df62",
+              "recovery_window": 16,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            }
+          },
+          "positive": {
+            "preview_chemical": [
+              0.3405188322067261,
+              0.3231421411037445,
+              0.2997039556503296,
+              0.3148674964904785
+            ],
+            "retain": {
+              "first_action": [
+                0.4035796523094177,
+                -0.9800331592559814,
+                0.08479855209589005,
+                0.8483009338378906
+              ],
+              "actions_sha256": "9f06201c1105174980fc78c3e7d0e43ffe03a9a64cb6425ad723a380dee78ed1",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            },
+            "reset": {
+              "first_action": [
+                0.4035796523094177,
+                -0.9800331592559814,
+                0.08479855209589005,
+                0.8483009338378906
+              ],
+              "actions_sha256": "9f06201c1105174980fc78c3e7d0e43ffe03a9a64cb6425ad723a380dee78ed1",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            }
+          }
+        },
+        {
+          "seed": 440092,
+          "occluded_observation_sha256": "683d63eee20c1ec958ea26b4db9b2b48b76500ce9ae93eb19860e6c01c5c2ca3",
+          "signed_turn": 0.0,
+          "food_delta": 0.0,
+          "negative": {
+            "preview_chemical": [
+              0.3448933959007263,
+              0.3193182349205017,
+              0.30402347445487976,
+              0.32731837034225464
+            ],
+            "retain": {
+              "first_action": [
+                0.4035796523094177,
+                -0.9800331592559814,
+                0.08479855209589005,
+                0.8483009338378906
+              ],
+              "actions_sha256": "c08b4e0f22bdcba442fec3c14a43df409d2fc50de9a4d7724bee99ccdeadeae9",
+              "recovery_window": 18,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            },
+            "reset": {
+              "first_action": [
+                0.4035796523094177,
+                -0.9800331592559814,
+                0.08479855209589005,
+                0.8483009338378906
+              ],
+              "actions_sha256": "c08b4e0f22bdcba442fec3c14a43df409d2fc50de9a4d7724bee99ccdeadeae9",
+              "recovery_window": 18,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            }
+          },
+          "positive": {
+            "preview_chemical": [
+              0.3448933959007263,
+              0.32731837034225464,
+              0.30402347445487976,
+              0.3193182349205017
+            ],
+            "retain": {
+              "first_action": [
+                0.4035796523094177,
+                -0.9800331592559814,
+                0.08479855209589005,
+                0.8483009338378906
+              ],
+              "actions_sha256": "9f06201c1105174980fc78c3e7d0e43ffe03a9a64cb6425ad723a380dee78ed1",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            },
+            "reset": {
+              "first_action": [
+                0.4035796523094177,
+                -0.9800331592559814,
+                0.08479855209589005,
+                0.8483009338378906
+              ],
+              "actions_sha256": "9f06201c1105174980fc78c3e7d0e43ffe03a9a64cb6425ad723a380dee78ed1",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            }
+          }
+        },
+        {
+          "seed": 440093,
+          "occluded_observation_sha256": "683d63eee20c1ec958ea26b4db9b2b48b76500ce9ae93eb19860e6c01c5c2ca3",
+          "signed_turn": 0.0,
+          "food_delta": 0.0,
+          "negative": {
+            "preview_chemical": [
+              0.338242769241333,
+              0.3132500648498535,
+              0.2971169948577881,
+              0.31985732913017273
+            ],
+            "retain": {
+              "first_action": [
+                0.4035796523094177,
+                -0.9800331592559814,
+                0.08479855209589005,
+                0.8483009338378906
+              ],
+              "actions_sha256": "5d8484e4b8cc854a93d5ed1f732c8d7a63976a393a6f2839d30f8b645e852587",
+              "recovery_window": 23,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            },
+            "reset": {
+              "first_action": [
+                0.4035796523094177,
+                -0.9800331592559814,
+                0.08479855209589005,
+                0.8483009338378906
+              ],
+              "actions_sha256": "5d8484e4b8cc854a93d5ed1f732c8d7a63976a393a6f2839d30f8b645e852587",
+              "recovery_window": 23,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            }
+          },
+          "positive": {
+            "preview_chemical": [
+              0.338242769241333,
+              0.31985732913017273,
+              0.2971169948577881,
+              0.3132500648498535
+            ],
+            "retain": {
+              "first_action": [
+                0.4035796523094177,
+                -0.9800331592559814,
+                0.08479855209589005,
+                0.8483009338378906
+              ],
+              "actions_sha256": "9f06201c1105174980fc78c3e7d0e43ffe03a9a64cb6425ad723a380dee78ed1",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            },
+            "reset": {
+              "first_action": [
+                0.4035796523094177,
+                -0.9800331592559814,
+                0.08479855209589005,
+                0.8483009338378906
+              ],
+              "actions_sha256": "9f06201c1105174980fc78c3e7d0e43ffe03a9a64cb6425ad723a380dee78ed1",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            }
+          }
+        },
+        {
+          "seed": 440094,
+          "occluded_observation_sha256": "683d63eee20c1ec958ea26b4db9b2b48b76500ce9ae93eb19860e6c01c5c2ca3",
+          "signed_turn": 0.0,
+          "food_delta": 0.0,
+          "negative": {
+            "preview_chemical": [
+              0.3412169814109802,
+              0.3163468539714813,
+              0.3000355064868927,
+              0.3226039409637451
+            ],
+            "retain": {
+              "first_action": [
+                0.4035796523094177,
+                -0.9800331592559814,
+                0.08479855209589005,
+                0.8483009338378906
+              ],
+              "actions_sha256": "0ece2261309ab36962d403d558e441d3aaf5648f166eb6dabb93acdc8821b491",
+              "recovery_window": 25,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            },
+            "reset": {
+              "first_action": [
+                0.4035796523094177,
+                -0.9800331592559814,
+                0.08479855209589005,
+                0.8483009338378906
+              ],
+              "actions_sha256": "0ece2261309ab36962d403d558e441d3aaf5648f166eb6dabb93acdc8821b491",
+              "recovery_window": 25,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            }
+          },
+          "positive": {
+            "preview_chemical": [
+              0.3412169814109802,
+              0.3226039409637451,
+              0.3000355064868927,
+              0.3163468539714813
+            ],
+            "retain": {
+              "first_action": [
+                0.4035796523094177,
+                -0.9800331592559814,
+                0.08479855209589005,
+                0.8483009338378906
+              ],
+              "actions_sha256": "9f06201c1105174980fc78c3e7d0e43ffe03a9a64cb6425ad723a380dee78ed1",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            },
+            "reset": {
+              "first_action": [
+                0.4035796523094177,
+                -0.9800331592559814,
+                0.08479855209589005,
+                0.8483009338378906
+              ],
+              "actions_sha256": "9f06201c1105174980fc78c3e7d0e43ffe03a9a64cb6425ad723a380dee78ed1",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "model": "feedforward-303",
+      "architecture": "feedforward",
+      "training_seed": 303,
+      "weights_sha256": "19aa342edf1b89cf77901aa84c27d1d7ba81a673df7341ff25b12d8dc5f6b2ca",
+      "pairs": [
+        {
+          "seed": 440091,
+          "occluded_observation_sha256": "683d63eee20c1ec958ea26b4db9b2b48b76500ce9ae93eb19860e6c01c5c2ca3",
+          "signed_turn": 0.0,
+          "food_delta": 0.0,
+          "negative": {
+            "preview_chemical": [
+              0.3405188322067261,
+              0.3148674964904785,
+              0.2997039556503296,
+              0.3231421411037445
+            ],
+            "retain": {
+              "first_action": [
+                0.03569569066166878,
+                0.8200017213821411,
+                0.022463204339146614,
+                0.5396882891654968
+              ],
+              "actions_sha256": "f878015b9a68ee7d5d5b6012b56bf83f017bf73b33efa5ea54c89b5f32fa7897",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            },
+            "reset": {
+              "first_action": [
+                0.03569569066166878,
+                0.8200017213821411,
+                0.022463204339146614,
+                0.5396882891654968
+              ],
+              "actions_sha256": "f878015b9a68ee7d5d5b6012b56bf83f017bf73b33efa5ea54c89b5f32fa7897",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            }
+          },
+          "positive": {
+            "preview_chemical": [
+              0.3405188322067261,
+              0.3231421411037445,
+              0.2997039556503296,
+              0.3148674964904785
+            ],
+            "retain": {
+              "first_action": [
+                0.03569569066166878,
+                0.8200017213821411,
+                0.022463204339146614,
+                0.5396882891654968
+              ],
+              "actions_sha256": "f878015b9a68ee7d5d5b6012b56bf83f017bf73b33efa5ea54c89b5f32fa7897",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            },
+            "reset": {
+              "first_action": [
+                0.03569569066166878,
+                0.8200017213821411,
+                0.022463204339146614,
+                0.5396882891654968
+              ],
+              "actions_sha256": "f878015b9a68ee7d5d5b6012b56bf83f017bf73b33efa5ea54c89b5f32fa7897",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            }
+          }
+        },
+        {
+          "seed": 440092,
+          "occluded_observation_sha256": "683d63eee20c1ec958ea26b4db9b2b48b76500ce9ae93eb19860e6c01c5c2ca3",
+          "signed_turn": 0.0,
+          "food_delta": 0.0,
+          "negative": {
+            "preview_chemical": [
+              0.3448933959007263,
+              0.3193182349205017,
+              0.30402347445487976,
+              0.32731837034225464
+            ],
+            "retain": {
+              "first_action": [
+                0.03569569066166878,
+                0.8200017213821411,
+                0.022463204339146614,
+                0.5396882891654968
+              ],
+              "actions_sha256": "f878015b9a68ee7d5d5b6012b56bf83f017bf73b33efa5ea54c89b5f32fa7897",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            },
+            "reset": {
+              "first_action": [
+                0.03569569066166878,
+                0.8200017213821411,
+                0.022463204339146614,
+                0.5396882891654968
+              ],
+              "actions_sha256": "f878015b9a68ee7d5d5b6012b56bf83f017bf73b33efa5ea54c89b5f32fa7897",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            }
+          },
+          "positive": {
+            "preview_chemical": [
+              0.3448933959007263,
+              0.32731837034225464,
+              0.30402347445487976,
+              0.3193182349205017
+            ],
+            "retain": {
+              "first_action": [
+                0.03569569066166878,
+                0.8200017213821411,
+                0.022463204339146614,
+                0.5396882891654968
+              ],
+              "actions_sha256": "f878015b9a68ee7d5d5b6012b56bf83f017bf73b33efa5ea54c89b5f32fa7897",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            },
+            "reset": {
+              "first_action": [
+                0.03569569066166878,
+                0.8200017213821411,
+                0.022463204339146614,
+                0.5396882891654968
+              ],
+              "actions_sha256": "f878015b9a68ee7d5d5b6012b56bf83f017bf73b33efa5ea54c89b5f32fa7897",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            }
+          }
+        },
+        {
+          "seed": 440093,
+          "occluded_observation_sha256": "683d63eee20c1ec958ea26b4db9b2b48b76500ce9ae93eb19860e6c01c5c2ca3",
+          "signed_turn": 0.0,
+          "food_delta": 0.0,
+          "negative": {
+            "preview_chemical": [
+              0.338242769241333,
+              0.3132500648498535,
+              0.2971169948577881,
+              0.31985732913017273
+            ],
+            "retain": {
+              "first_action": [
+                0.03569569066166878,
+                0.8200017213821411,
+                0.022463204339146614,
+                0.5396882891654968
+              ],
+              "actions_sha256": "f878015b9a68ee7d5d5b6012b56bf83f017bf73b33efa5ea54c89b5f32fa7897",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            },
+            "reset": {
+              "first_action": [
+                0.03569569066166878,
+                0.8200017213821411,
+                0.022463204339146614,
+                0.5396882891654968
+              ],
+              "actions_sha256": "f878015b9a68ee7d5d5b6012b56bf83f017bf73b33efa5ea54c89b5f32fa7897",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            }
+          },
+          "positive": {
+            "preview_chemical": [
+              0.338242769241333,
+              0.31985732913017273,
+              0.2971169948577881,
+              0.3132500648498535
+            ],
+            "retain": {
+              "first_action": [
+                0.03569569066166878,
+                0.8200017213821411,
+                0.022463204339146614,
+                0.5396882891654968
+              ],
+              "actions_sha256": "f878015b9a68ee7d5d5b6012b56bf83f017bf73b33efa5ea54c89b5f32fa7897",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            },
+            "reset": {
+              "first_action": [
+                0.03569569066166878,
+                0.8200017213821411,
+                0.022463204339146614,
+                0.5396882891654968
+              ],
+              "actions_sha256": "f878015b9a68ee7d5d5b6012b56bf83f017bf73b33efa5ea54c89b5f32fa7897",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            }
+          }
+        },
+        {
+          "seed": 440094,
+          "occluded_observation_sha256": "683d63eee20c1ec958ea26b4db9b2b48b76500ce9ae93eb19860e6c01c5c2ca3",
+          "signed_turn": 0.0,
+          "food_delta": 0.0,
+          "negative": {
+            "preview_chemical": [
+              0.3412169814109802,
+              0.3163468539714813,
+              0.3000355064868927,
+              0.3226039409637451
+            ],
+            "retain": {
+              "first_action": [
+                0.03569569066166878,
+                0.8200017213821411,
+                0.022463204339146614,
+                0.5396882891654968
+              ],
+              "actions_sha256": "f878015b9a68ee7d5d5b6012b56bf83f017bf73b33efa5ea54c89b5f32fa7897",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            },
+            "reset": {
+              "first_action": [
+                0.03569569066166878,
+                0.8200017213821411,
+                0.022463204339146614,
+                0.5396882891654968
+              ],
+              "actions_sha256": "f878015b9a68ee7d5d5b6012b56bf83f017bf73b33efa5ea54c89b5f32fa7897",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            }
+          },
+          "positive": {
+            "preview_chemical": [
+              0.3412169814109802,
+              0.3226039409637451,
+              0.3000355064868927,
+              0.3163468539714813
+            ],
+            "retain": {
+              "first_action": [
+                0.03569569066166878,
+                0.8200017213821411,
+                0.022463204339146614,
+                0.5396882891654968
+              ],
+              "actions_sha256": "f878015b9a68ee7d5d5b6012b56bf83f017bf73b33efa5ea54c89b5f32fa7897",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            },
+            "reset": {
+              "first_action": [
+                0.03569569066166878,
+                0.8200017213821411,
+                0.022463204339146614,
+                0.5396882891654968
+              ],
+              "actions_sha256": "f878015b9a68ee7d5d5b6012b56bf83f017bf73b33efa5ea54c89b5f32fa7897",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "model": "recurrent-101",
+      "architecture": "recurrent",
+      "training_seed": 101,
+      "weights_sha256": "43f6cafbbde237386d8ff7a9fdac115bbce1210332ce13f0830bc6c3803fd3f2",
+      "pairs": [
+        {
+          "seed": 440091,
+          "occluded_observation_sha256": "683d63eee20c1ec958ea26b4db9b2b48b76500ce9ae93eb19860e6c01c5c2ca3",
+          "signed_turn": 4.738569259643555e-06,
+          "food_delta": 0.0,
+          "negative": {
+            "preview_chemical": [
+              0.3405188322067261,
+              0.3148674964904785,
+              0.2997039556503296,
+              0.3231421411037445
+            ],
+            "retain": {
+              "first_action": [
+                0.1866166591644287,
+                0.9926701188087463,
+                0.3146205246448517,
+                0.0644977018237114
+              ],
+              "actions_sha256": "529022a4b9159e07928666937aeef89af64438747de29085c3153eb39b22ce2d",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            },
+            "reset": {
+              "first_action": [
+                0.4011572003364563,
+                0.5939348340034485,
+                0.1607402265071869,
+                0.3377610445022583
+              ],
+              "actions_sha256": "6ac8c93796357216c0bfd94293ef7d74421d4573d450bfac588bf54d975c6523",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            }
+          },
+          "positive": {
+            "preview_chemical": [
+              0.3405188322067261,
+              0.3231421411037445,
+              0.2997039556503296,
+              0.3148674964904785
+            ],
+            "retain": {
+              "first_action": [
+                0.1864059865474701,
+                0.9926795959472656,
+                0.3146418631076813,
+                0.06449384987354279
+              ],
+              "actions_sha256": "df35e07693b9b14cad9ada80e89b485350f33727faec87da378c87783a571046",
+              "recovery_window": 13,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            },
+            "reset": {
+              "first_action": [
+                0.4011572003364563,
+                0.5939348340034485,
+                0.1607402265071869,
+                0.3377610445022583
+              ],
+              "actions_sha256": "1d0f69592250c9db45aef055a70d576ef51ca04c10997e71e48101530132b69a",
+              "recovery_window": 14,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            }
+          }
+        },
+        {
+          "seed": 440092,
+          "occluded_observation_sha256": "683d63eee20c1ec958ea26b4db9b2b48b76500ce9ae93eb19860e6c01c5c2ca3",
+          "signed_turn": 4.500150680541992e-06,
+          "food_delta": 0.0,
+          "negative": {
+            "preview_chemical": [
+              0.3448933959007263,
+              0.3193182349205017,
+              0.30402347445487976,
+              0.32731837034225464
+            ],
+            "retain": {
+              "first_action": [
+                0.18654067814350128,
+                0.9927007555961609,
+                0.3145408034324646,
+                0.06433631479740143
+              ],
+              "actions_sha256": "b6b322d899d3cf2882bd93fb1cf106a9a1237c7b58848ccdc361f77b4c891b17",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            },
+            "reset": {
+              "first_action": [
+                0.4011572003364563,
+                0.5939348340034485,
+                0.1607402265071869,
+                0.3377610445022583
+              ],
+              "actions_sha256": "6ac8c93796357216c0bfd94293ef7d74421d4573d450bfac588bf54d975c6523",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            }
+          },
+          "positive": {
+            "preview_chemical": [
+              0.3448933959007263,
+              0.32731837034225464,
+              0.30402347445487976,
+              0.3193182349205017
+            ],
+            "retain": {
+              "first_action": [
+                0.18633697926998138,
+                0.992709755897522,
+                0.31456059217453003,
+                0.06433309614658356
+              ],
+              "actions_sha256": "7f39ccddf4c2a991e4306187d5d4d09029407b5878e55f9ff2633d4f829f739e",
+              "recovery_window": 14,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            },
+            "reset": {
+              "first_action": [
+                0.4011572003364563,
+                0.5939348340034485,
+                0.1607402265071869,
+                0.3377610445022583
+              ],
+              "actions_sha256": "8651e927def26b26018a1dfb43748a3884dbf824372b440338ef9158399682b4",
+              "recovery_window": 15,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            }
+          }
+        },
+        {
+          "seed": 440093,
+          "occluded_observation_sha256": "683d63eee20c1ec958ea26b4db9b2b48b76500ce9ae93eb19860e6c01c5c2ca3",
+          "signed_turn": 3.7848949432373047e-06,
+          "food_delta": 0.0,
+          "negative": {
+            "preview_chemical": [
+              0.338242769241333,
+              0.3132500648498535,
+              0.2971169948577881,
+              0.31985732913017273
+            ],
+            "retain": {
+              "first_action": [
+                0.18663547933101654,
+                0.9926536083221436,
+                0.3146637976169586,
+                0.06458986550569534
+              ],
+              "actions_sha256": "facf01805707da4093a61c143d2fa86ac6542f71c9eb22ffb06217751f28c1f2",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            },
+            "reset": {
+              "first_action": [
+                0.4011572003364563,
+                0.5939348340034485,
+                0.1607402265071869,
+                0.3377610445022583
+              ],
+              "actions_sha256": "6ac8c93796357216c0bfd94293ef7d74421d4573d450bfac588bf54d975c6523",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            }
+          },
+          "positive": {
+            "preview_chemical": [
+              0.338242769241333,
+              0.31985732913017273,
+              0.2971169948577881,
+              0.3132500648498535
+            ],
+            "retain": {
+              "first_action": [
+                0.1864672303199768,
+                0.99266117811203,
+                0.3146812319755554,
+                0.0645865797996521
+              ],
+              "actions_sha256": "78f6c7921bfcee30d37f938f7cf1b82061a6eb64770c5217efdef61f7567f939",
+              "recovery_window": 17,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            },
+            "reset": {
+              "first_action": [
+                0.4011572003364563,
+                0.5939348340034485,
+                0.1607402265071869,
+                0.3377610445022583
+              ],
+              "actions_sha256": "f13049900b542f8fef859045a94ac994a131ad2bf968751b1f3abe746be2fe39",
+              "recovery_window": 18,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            }
+          }
+        },
+        {
+          "seed": 440094,
+          "occluded_observation_sha256": "683d63eee20c1ec958ea26b4db9b2b48b76500ce9ae93eb19860e6c01c5c2ca3",
+          "signed_turn": 3.546476364135742e-06,
+          "food_delta": 0.0,
+          "negative": {
+            "preview_chemical": [
+              0.3412169814109802,
+              0.3163468539714813,
+              0.3000355064868927,
+              0.3226039409637451
+            ],
+            "retain": {
+              "first_action": [
+                0.186578631401062,
+                0.9926750063896179,
+                0.3146137297153473,
+                0.06447870284318924
+              ],
+              "actions_sha256": "1f164dc82b6bcc5f674aa04b9d3e295ad0744de88d520361574573b80ac9d3a3",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            },
+            "reset": {
+              "first_action": [
+                0.4011572003364563,
+                0.5939348340034485,
+                0.1607402265071869,
+                0.3377610445022583
+              ],
+              "actions_sha256": "6ac8c93796357216c0bfd94293ef7d74421d4573d450bfac588bf54d975c6523",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            }
+          },
+          "positive": {
+            "preview_chemical": [
+              0.3412169814109802,
+              0.3226039409637451,
+              0.3000355064868927,
+              0.3163468539714813
+            ],
+            "retain": {
+              "first_action": [
+                0.1864192932844162,
+                0.9926820993423462,
+                0.31462976336479187,
+                0.06447584182024002
+              ],
+              "actions_sha256": "a85b53c99596ad9918c23994cc72d24857edeeb2c2ee07ee633278fcae0cffce",
+              "recovery_window": 18,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            },
+            "reset": {
+              "first_action": [
+                0.4011572003364563,
+                0.5939348340034485,
+                0.1607402265071869,
+                0.3377610445022583
+              ],
+              "actions_sha256": "b6c6081118814ea5460a280d2f6b6323d7f504ebbca408c032f8cd8b48d13395",
+              "recovery_window": 19,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "model": "recurrent-202",
+      "architecture": "recurrent",
+      "training_seed": 202,
+      "weights_sha256": "560e3fce30e2050c9a28fc9f854252f88534101942e5f542ef5ab8eb2bb41b11",
+      "pairs": [
+        {
+          "seed": 440091,
+          "occluded_observation_sha256": "683d63eee20c1ec958ea26b4db9b2b48b76500ce9ae93eb19860e6c01c5c2ca3",
+          "signed_turn": 7.644295692443848e-05,
+          "food_delta": 0.0,
+          "negative": {
+            "preview_chemical": [
+              0.3405188322067261,
+              0.3148674964904785,
+              0.2997039556503296,
+              0.3231421411037445
+            ],
+            "retain": {
+              "first_action": [
+                0.6913452744483948,
+                -0.8693300485610962,
+                0.14493881165981293,
+                0.721842348575592
+              ],
+              "actions_sha256": "c786972c1a9ddf0a6284d7b304505d76b42470c3ab1bbd2cee3e868cb3e53ad7",
+              "recovery_window": 13,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            },
+            "reset": {
+              "first_action": [
+                0.5831830501556396,
+                -0.6087356805801392,
+                0.1287950575351715,
+                0.6429711580276489
+              ],
+              "actions_sha256": "cda95edd2a55dfb4e194a46509fd5d341b498334e6885b5e76469444f191d38f",
+              "recovery_window": 13,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            }
+          },
+          "positive": {
+            "preview_chemical": [
+              0.3405188322067261,
+              0.3231421411037445,
+              0.2997039556503296,
+              0.3148674964904785
+            ],
+            "retain": {
+              "first_action": [
+                0.6915869116783142,
+                -0.8691771626472473,
+                0.14496766030788422,
+                0.7215583920478821
+              ],
+              "actions_sha256": "6912d4808ae2f769959d008dcea18ca3aacd9b8924d17df0e404cddcb9af4d57",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            },
+            "reset": {
+              "first_action": [
+                0.5831830501556396,
+                -0.6087356805801392,
+                0.1287950575351715,
+                0.6429711580276489
+              ],
+              "actions_sha256": "b9b7a13e661f2d1840933780b4ec459738aae319965911fe996e62875565b3c0",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            }
+          }
+        },
+        {
+          "seed": 440092,
+          "occluded_observation_sha256": "683d63eee20c1ec958ea26b4db9b2b48b76500ce9ae93eb19860e6c01c5c2ca3",
+          "signed_turn": 7.382035255432129e-05,
+          "food_delta": 0.0,
+          "negative": {
+            "preview_chemical": [
+              0.3448933959007263,
+              0.3193182349205017,
+              0.30402347445487976,
+              0.32731837034225464
+            ],
+            "retain": {
+              "first_action": [
+                0.6910703182220459,
+                -0.8692562580108643,
+                0.14491936564445496,
+                0.7219576835632324
+              ],
+              "actions_sha256": "a6be54e9ddb7c520e34e8c07e84438cabed1655616d86f906e66085e2fbdce89",
+              "recovery_window": 13,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            },
+            "reset": {
+              "first_action": [
+                0.5831830501556396,
+                -0.6087356805801392,
+                0.1287950575351715,
+                0.6429711580276489
+              ],
+              "actions_sha256": "7c5e61b82ef727b94861e4901458d5ddda3c89353d8dca86de01d08b5f141a4e",
+              "recovery_window": 14,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            }
+          },
+          "positive": {
+            "preview_chemical": [
+              0.3448933959007263,
+              0.32731837034225464,
+              0.30402347445487976,
+              0.3193182349205017
+            ],
+            "retain": {
+              "first_action": [
+                0.6913071870803833,
+                -0.8691086173057556,
+                0.14494766294956207,
+                0.7216820120811462
+              ],
+              "actions_sha256": "10ea31ab697f2c1428aa704ed954cae39ccc54500fa48ef00906d9464e6849f6",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            },
+            "reset": {
+              "first_action": [
+                0.5831830501556396,
+                -0.6087356805801392,
+                0.1287950575351715,
+                0.6429711580276489
+              ],
+              "actions_sha256": "b9b7a13e661f2d1840933780b4ec459738aae319965911fe996e62875565b3c0",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            }
+          }
+        },
+        {
+          "seed": 440093,
+          "occluded_observation_sha256": "683d63eee20c1ec958ea26b4db9b2b48b76500ce9ae93eb19860e6c01c5c2ca3",
+          "signed_turn": 6.103515625e-05,
+          "food_delta": 0.0,
+          "negative": {
+            "preview_chemical": [
+              0.338242769241333,
+              0.3132500648498535,
+              0.2971169948577881,
+              0.31985732913017273
+            ],
+            "retain": {
+              "first_action": [
+                0.6915141344070435,
+                -0.8693622350692749,
+                0.14495141804218292,
+                0.7217636108398438
+              ],
+              "actions_sha256": "92e429f007859a8723de30735f74f145547933ebd2ed97010b0f9383e4dde65b",
+              "recovery_window": 16,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            },
+            "reset": {
+              "first_action": [
+                0.5831830501556396,
+                -0.6087356805801392,
+                0.1287950575351715,
+                0.6429711580276489
+              ],
+              "actions_sha256": "5c4da8395f368f9c953a51f6032c7afdf0151382a1211d8b0667ed93f03bd9f5",
+              "recovery_window": 17,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            }
+          },
+          "positive": {
+            "preview_chemical": [
+              0.338242769241333,
+              0.31985732913017273,
+              0.2971169948577881,
+              0.3132500648498535
+            ],
+            "retain": {
+              "first_action": [
+                0.6917056441307068,
+                -0.8692401647567749,
+                0.1449742466211319,
+                0.7215372920036316
+              ],
+              "actions_sha256": "f1cdc4749b8dec55fd1a76ca50ad37788a008b44ae25768ce18ea190d339cafa",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            },
+            "reset": {
+              "first_action": [
+                0.5831830501556396,
+                -0.6087356805801392,
+                0.1287950575351715,
+                0.6429711580276489
+              ],
+              "actions_sha256": "b9b7a13e661f2d1840933780b4ec459738aae319965911fe996e62875565b3c0",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            }
+          }
+        },
+        {
+          "seed": 440094,
+          "occluded_observation_sha256": "683d63eee20c1ec958ea26b4db9b2b48b76500ce9ae93eb19860e6c01c5c2ca3",
+          "signed_turn": 5.7816505432128906e-05,
+          "food_delta": 0.0,
+          "negative": {
+            "preview_chemical": [
+              0.3412169814109802,
+              0.3163468539714813,
+              0.3000355064868927,
+              0.3226039409637451
+            ],
+            "retain": {
+              "first_action": [
+                0.691332221031189,
+                -0.8693119883537292,
+                0.14493878185749054,
+                0.721839189529419
+              ],
+              "actions_sha256": "27c463eed6cccd2ed2fcc6aaac674bc87b352b02808e6f71dd264202450be661",
+              "recovery_window": 17,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            },
+            "reset": {
+              "first_action": [
+                0.5831830501556396,
+                -0.6087356805801392,
+                0.1287950575351715,
+                0.6429711580276489
+              ],
+              "actions_sha256": "3f0a9d5391fa1a81c3d9a64174108269b7d6f274c0fd75adc15256500305f6b3",
+              "recovery_window": 18,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            }
+          },
+          "positive": {
+            "preview_chemical": [
+              0.3412169814109802,
+              0.3226039409637451,
+              0.3000355064868927,
+              0.3163468539714813
+            ],
+            "retain": {
+              "first_action": [
+                0.691515326499939,
+                -0.869196355342865,
+                0.14496062695980072,
+                0.7216243147850037
+              ],
+              "actions_sha256": "e041b7c11b415173b8ac67622ea8d4c87635768389a89187c746a9ae448a8dc2",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            },
+            "reset": {
+              "first_action": [
+                0.5831830501556396,
+                -0.6087356805801392,
+                0.1287950575351715,
+                0.6429711580276489
+              ],
+              "actions_sha256": "b9b7a13e661f2d1840933780b4ec459738aae319965911fe996e62875565b3c0",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "model": "recurrent-303",
+      "architecture": "recurrent",
+      "training_seed": 303,
+      "weights_sha256": "2fc0b496e958f5833248cc7decc92dd4b9447f36dfa79cc04971244e73411049",
+      "pairs": [
+        {
+          "seed": 440091,
+          "occluded_observation_sha256": "683d63eee20c1ec958ea26b4db9b2b48b76500ce9ae93eb19860e6c01c5c2ca3",
+          "signed_turn": 4.3451786041259766e-05,
+          "food_delta": 0.0,
+          "negative": {
+            "preview_chemical": [
+              0.3405188322067261,
+              0.3148674964904785,
+              0.2997039556503296,
+              0.3231421411037445
+            ],
+            "retain": {
+              "first_action": [
+                0.6576046943664551,
+                0.9326772689819336,
+                0.13054120540618896,
+                0.35283705592155457
+              ],
+              "actions_sha256": "b72ca70450a717ce09547ac8b6946955654a1ea2e460a7c795ee2e99cf2eb340",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            },
+            "reset": {
+              "first_action": [
+                0.585946261882782,
+                0.8358843922615051,
+                0.12549546360969543,
+                0.39593783020973206
+              ],
+              "actions_sha256": "370806069a425eb581ca2265e293c9b73d83ab69f5157463ea9dae0debf66e19",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            }
+          },
+          "positive": {
+            "preview_chemical": [
+              0.3405188322067261,
+              0.3231421411037445,
+              0.2997039556503296,
+              0.3148674964904785
+            ],
+            "retain": {
+              "first_action": [
+                0.6572045683860779,
+                0.9327641725540161,
+                0.13038338720798492,
+                0.35327184200286865
+              ],
+              "actions_sha256": "e7522193f12740b4411a843c240a2feb2c1d3452c62e824a104504a8d462bc3e",
+              "recovery_window": 13,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            },
+            "reset": {
+              "first_action": [
+                0.585946261882782,
+                0.8358843922615051,
+                0.12549546360969543,
+                0.39593783020973206
+              ],
+              "actions_sha256": "ac015d39a9f259727a38d0944c71c744b6fa855b57be74e0fbc198ecbbf6b6b8",
+              "recovery_window": 13,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            }
+          }
+        },
+        {
+          "seed": 440092,
+          "occluded_observation_sha256": "683d63eee20c1ec958ea26b4db9b2b48b76500ce9ae93eb19860e6c01c5c2ca3",
+          "signed_turn": 4.145503044128418e-05,
+          "food_delta": 0.0,
+          "negative": {
+            "preview_chemical": [
+              0.3448933959007263,
+              0.3193182349205017,
+              0.30402347445487976,
+              0.32731837034225464
+            ],
+            "retain": {
+              "first_action": [
+                0.657010018825531,
+                0.9322999119758606,
+                0.13034524023532867,
+                0.35324767231941223
+              ],
+              "actions_sha256": "2877fa9bb1cfe1719298d9f564af55e049e8315e965e93bab3861747e117fed1",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            },
+            "reset": {
+              "first_action": [
+                0.585946261882782,
+                0.8358843922615051,
+                0.12549546360969543,
+                0.39593783020973206
+              ],
+              "actions_sha256": "370806069a425eb581ca2265e293c9b73d83ab69f5157463ea9dae0debf66e19",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            }
+          },
+          "positive": {
+            "preview_chemical": [
+              0.3448933959007263,
+              0.32731837034225464,
+              0.30402347445487976,
+              0.3193182349205017
+            ],
+            "retain": {
+              "first_action": [
+                0.656618595123291,
+                0.9323828220367432,
+                0.13019181787967682,
+                0.3536703586578369
+              ],
+              "actions_sha256": "4389033a977b1dd74949aee91a15996a19b4d02a0cb76a1b8fd8574ea41c2807",
+              "recovery_window": 13,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            },
+            "reset": {
+              "first_action": [
+                0.585946261882782,
+                0.8358843922615051,
+                0.12549546360969543,
+                0.39593783020973206
+              ],
+              "actions_sha256": "fd12103f0f4fcb8a41b0b8fc389ffda2122267b45280808827ccf0adc7cc2edd",
+              "recovery_window": 14,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            }
+          }
+        },
+        {
+          "seed": 440093,
+          "occluded_observation_sha256": "683d63eee20c1ec958ea26b4db9b2b48b76500ce9ae93eb19860e6c01c5c2ca3",
+          "signed_turn": 3.489851951599121e-05,
+          "food_delta": 0.0,
+          "negative": {
+            "preview_chemical": [
+              0.338242769241333,
+              0.3132500648498535,
+              0.2971169948577881,
+              0.31985732913017273
+            ],
+            "retain": {
+              "first_action": [
+                0.6578778028488159,
+                0.9328939914703369,
+                0.13062860071659088,
+                0.35266754031181335
+              ],
+              "actions_sha256": "65568354f400e330363ea13493a14f62947e8aa7a215530095f950f9a5e80bfd",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            },
+            "reset": {
+              "first_action": [
+                0.585946261882782,
+                0.8358843922615051,
+                0.12549546360969543,
+                0.39593783020973206
+              ],
+              "actions_sha256": "370806069a425eb581ca2265e293c9b73d83ab69f5157463ea9dae0debf66e19",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            }
+          },
+          "positive": {
+            "preview_chemical": [
+              0.338242769241333,
+              0.31985732913017273,
+              0.2971169948577881,
+              0.3132500648498535
+            ],
+            "retain": {
+              "first_action": [
+                0.6575604677200317,
+                0.9329637885093689,
+                0.13050298392772675,
+                0.35301363468170166
+              ],
+              "actions_sha256": "59ae3ab42e7199a1ba30469358f0908b6806e9fb67c0b4ee871a30607542dd53",
+              "recovery_window": 16,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            },
+            "reset": {
+              "first_action": [
+                0.585946261882782,
+                0.8358843922615051,
+                0.12549546360969543,
+                0.39593783020973206
+              ],
+              "actions_sha256": "6556c843a6ca615873ccac6388113261596e54ce27485047bd9ea9844b8191e1",
+              "recovery_window": 17,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            }
+          }
+        },
+        {
+          "seed": 440094,
+          "occluded_observation_sha256": "683d63eee20c1ec958ea26b4db9b2b48b76500ce9ae93eb19860e6c01c5c2ca3",
+          "signed_turn": 3.2782554626464844e-05,
+          "food_delta": 0.0,
+          "negative": {
+            "preview_chemical": [
+              0.3412169814109802,
+              0.3163468539714813,
+              0.3000355064868927,
+              0.3226039409637451
+            ],
+            "retain": {
+              "first_action": [
+                0.6574759483337402,
+                0.9326443672180176,
+                0.13049517571926117,
+                0.3529486358165741
+              ],
+              "actions_sha256": "58985cb6b63eef631fc10e87129de0c396126073c1a92d8fc9c2ee2635cb5ae6",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            },
+            "reset": {
+              "first_action": [
+                0.585946261882782,
+                0.8358843922615051,
+                0.12549546360969543,
+                0.39593783020973206
+              ],
+              "actions_sha256": "370806069a425eb581ca2265e293c9b73d83ab69f5157463ea9dae0debf66e19",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            }
+          },
+          "positive": {
+            "preview_chemical": [
+              0.3412169814109802,
+              0.3226039409637451,
+              0.3000355064868927,
+              0.3163468539714813
+            ],
+            "retain": {
+              "first_action": [
+                0.6571729779243469,
+                0.9327099323272705,
+                0.13037575781345367,
+                0.35327765345573425
+              ],
+              "actions_sha256": "c9084f4a0c9028d0ca70df371e81d9430a8ceed175916fe191f7bd6e27098846",
+              "recovery_window": 17,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            },
+            "reset": {
+              "first_action": [
+                0.585946261882782,
+                0.8358843922615051,
+                0.12549546360969543,
+                0.39593783020973206
+              ],
+              "actions_sha256": "9ba9bd27ebcd6452487dfe500cb5575c4e9bddeadbdbd4067ae624648ae3fed3",
+              "recovery_window": 18,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "model": "hybrid-101",
+      "architecture": "hybrid",
+      "training_seed": 101,
+      "weights_sha256": "535dc022ad32269bed6a6b48308451b1a97cd7863ae7609c4d3b96e1596083f6",
+      "pairs": [
+        {
+          "seed": 440091,
+          "occluded_observation_sha256": "683d63eee20c1ec958ea26b4db9b2b48b76500ce9ae93eb19860e6c01c5c2ca3",
+          "signed_turn": 0.0001729428768157959,
+          "food_delta": 0.0,
+          "negative": {
+            "preview_chemical": [
+              0.3405188322067261,
+              0.3148674964904785,
+              0.2997039556503296,
+              0.3231421411037445
+            ],
+            "retain": {
+              "first_action": [
+                0.27794450521469116,
+                -0.9293494820594788,
+                1.0,
+                0.29062655568122864
+              ],
+              "actions_sha256": "06c9981be9d556a97343f41e49468a22c6f913a83150970f98e14b3b93280ec8",
+              "recovery_window": 10,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 102
+            },
+            "reset": {
+              "first_action": [
+                0.26466453075408936,
+                -0.5715728402137756,
+                1.0,
+                0.4316016435623169
+              ],
+              "actions_sha256": "4ee42e93e89d0c845f1f73b710b5c984d3860ce81be22202a0b7fda2f98aa885",
+              "recovery_window": 12,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 118
+            }
+          },
+          "positive": {
+            "preview_chemical": [
+              0.3405188322067261,
+              0.3231421411037445,
+              0.2997039556503296,
+              0.3148674964904785
+            ],
+            "retain": {
+              "first_action": [
+                0.2781867980957031,
+                -0.9290035963058472,
+                1.0,
+                0.29062432050704956
+              ],
+              "actions_sha256": "aee74d25246d60af6cb5759095e48c603b9343f3d40cc746dddb9e3c9e5877cb",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 103
+            },
+            "reset": {
+              "first_action": [
+                0.26466453075408936,
+                -0.5715728402137756,
+                1.0,
+                0.4316016435623169
+              ],
+              "actions_sha256": "a684dae7617f65e90782c40ffab47998d7c73df3b52425e2af69e8fc1ecd6ff4",
+              "recovery_window": 215,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 120
+            }
+          }
+        },
+        {
+          "seed": 440092,
+          "occluded_observation_sha256": "683d63eee20c1ec958ea26b4db9b2b48b76500ce9ae93eb19860e6c01c5c2ca3",
+          "signed_turn": 0.00016623735427856445,
+          "food_delta": 0.0,
+          "negative": {
+            "preview_chemical": [
+              0.3448933959007263,
+              0.3193182349205017,
+              0.30402347445487976,
+              0.32731837034225464
+            ],
+            "retain": {
+              "first_action": [
+                0.277715265750885,
+                -0.9294030666351318,
+                1.0,
+                0.290450781583786
+              ],
+              "actions_sha256": "4c15e6805816b0cd7ede5b13ac324019dbd0a1b14aa9a75150d3b2aad30f0afc",
+              "recovery_window": 11,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 102
+            },
+            "reset": {
+              "first_action": [
+                0.26466453075408936,
+                -0.5715728402137756,
+                1.0,
+                0.4316016435623169
+              ],
+              "actions_sha256": "1a124b608bfe27cf5bfd12437595dea247f4364be8ee4bd1ab2e33768be4e9a5",
+              "recovery_window": 12,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 118
+            }
+          },
+          "positive": {
+            "preview_chemical": [
+              0.3448933959007263,
+              0.32731837034225464,
+              0.30402347445487976,
+              0.3193182349205017
+            ],
+            "retain": {
+              "first_action": [
+                0.2779511511325836,
+                -0.9290705919265747,
+                1.0,
+                0.2904480993747711
+              ],
+              "actions_sha256": "a3dbd88b5b3146616741c08324c93433b34e68bb1f10ac859e140474397e2aff",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 103
+            },
+            "reset": {
+              "first_action": [
+                0.26466453075408936,
+                -0.5715728402137756,
+                1.0,
+                0.4316016435623169
+              ],
+              "actions_sha256": "bea91e3e1eacbd0a738ed07757797d99f2d436799216bbadc5251bf075916dfa",
+              "recovery_window": 215,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 120
+            }
+          }
+        },
+        {
+          "seed": 440093,
+          "occluded_observation_sha256": "683d63eee20c1ec958ea26b4db9b2b48b76500ce9ae93eb19860e6c01c5c2ca3",
+          "signed_turn": 0.0001385211944580078,
+          "food_delta": 0.0,
+          "negative": {
+            "preview_chemical": [
+              0.338242769241333,
+              0.3132500648498535,
+              0.2971169948577881,
+              0.31985732913017273
+            ],
+            "retain": {
+              "first_action": [
+                0.2780957818031311,
+                -0.9292818307876587,
+                1.0,
+                0.2907238304615021
+              ],
+              "actions_sha256": "ce2de4a4ada46176455bc455e0187f7967d056c5df0d45bffe9b06403c95ae9d",
+              "recovery_window": 13,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 102
+            },
+            "reset": {
+              "first_action": [
+                0.26466453075408936,
+                -0.5715728402137756,
+                1.0,
+                0.4316016435623169
+              ],
+              "actions_sha256": "d3014277a800b0d07f4ab8246f273db74acb063fc13b1ded9c1f142476e6c3bf",
+              "recovery_window": 14,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 118
+            }
+          },
+          "positive": {
+            "preview_chemical": [
+              0.338242769241333,
+              0.31985732913017273,
+              0.2971169948577881,
+              0.3132500648498535
+            ],
+            "retain": {
+              "first_action": [
+                0.27828851342201233,
+                -0.9290047883987427,
+                1.0,
+                0.2907222807407379
+              ],
+              "actions_sha256": "d122243f50b1ce02eae1b6c2eedf46c8da69ae2d6d9abe167a682b576f9a3ef7",
+              "recovery_window": 213,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 103
+            },
+            "reset": {
+              "first_action": [
+                0.26466453075408936,
+                -0.5715728402137756,
+                1.0,
+                0.4316016435623169
+              ],
+              "actions_sha256": "dfe3f721d47717888b3b4c3c25a80fbfdc82662d023d710c2d9aebdaaab9825e",
+              "recovery_window": 152,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 120
+            }
+          }
+        },
+        {
+          "seed": 440094,
+          "occluded_observation_sha256": "683d63eee20c1ec958ea26b4db9b2b48b76500ce9ae93eb19860e6c01c5c2ca3",
+          "signed_turn": 0.00013065338134765625,
+          "food_delta": 0.0,
+          "negative": {
+            "preview_chemical": [
+              0.3412169814109802,
+              0.3163468539714813,
+              0.3000355064868927,
+              0.3226039409637451
+            ],
+            "retain": {
+              "first_action": [
+                0.2779442071914673,
+                -0.929317057132721,
+                1.0,
+                0.29060396552085876
+              ],
+              "actions_sha256": "4ea05e9d79540c738ee98766ee70d31f1fb14ae9b145ad628e042e6150cca6d3",
+              "recovery_window": 13,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 102
+            },
+            "reset": {
+              "first_action": [
+                0.26466453075408936,
+                -0.5715728402137756,
+                1.0,
+                0.4316016435623169
+              ],
+              "actions_sha256": "e4a03744f5ff62610d522eb3627e36bf3c498380b4f13e715f3284bceecf8396",
+              "recovery_window": 14,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 118
+            }
+          },
+          "positive": {
+            "preview_chemical": [
+              0.3412169814109802,
+              0.3226039409637451,
+              0.3000355064868927,
+              0.3163468539714813
+            ],
+            "retain": {
+              "first_action": [
+                0.2781275808811188,
+                -0.9290557503700256,
+                1.0,
+                0.2906022369861603
+              ],
+              "actions_sha256": "2fcb0e6777055e91f2528e1d30f849d4eeeb0804ffa8e983622243513bec9029",
+              "recovery_window": 213,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 103
+            },
+            "reset": {
+              "first_action": [
+                0.26466453075408936,
+                -0.5715728402137756,
+                1.0,
+                0.4316016435623169
+              ],
+              "actions_sha256": "57c0efc075081ab7b66674481839116241de8094a71e54c42605593892023de3",
+              "recovery_window": 152,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 120
+            }
+          }
+        }
+      ]
+    },
+    {
+      "model": "hybrid-202",
+      "architecture": "hybrid",
+      "training_seed": 202,
+      "weights_sha256": "3420833e2251d9f217e07e961a79af4c3eee134080caa8ded3af8f88bbbc875a",
+      "pairs": [
+        {
+          "seed": 440091,
+          "occluded_observation_sha256": "683d63eee20c1ec958ea26b4db9b2b48b76500ce9ae93eb19860e6c01c5c2ca3",
+          "signed_turn": -4.708766937255859e-06,
+          "food_delta": 0.0,
+          "negative": {
+            "preview_chemical": [
+              0.3405188322067261,
+              0.3148674964904785,
+              0.2997039556503296,
+              0.3231421411037445
+            ],
+            "retain": {
+              "first_action": [
+                0.42738184332847595,
+                0.9906294345855713,
+                1.0,
+                0.094183050096035
+              ],
+              "actions_sha256": "08d9a410863fd8381d95442c98c05d8f8364ad2d96fc1986d10b0625e5cef23f",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 88
+            },
+            "reset": {
+              "first_action": [
+                0.3124082088470459,
+                0.7757089138031006,
+                1.0,
+                0.2632080316543579
+              ],
+              "actions_sha256": "f74cac2699e134641056164ebc63f09877579b9e53ad5511c4759d6275eb7596",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 95
+            }
+          },
+          "positive": {
+            "preview_chemical": [
+              0.3405188322067261,
+              0.3231421411037445,
+              0.2997039556503296,
+              0.3148674964904785
+            ],
+            "retain": {
+              "first_action": [
+                0.42717209458351135,
+                0.9906200170516968,
+                1.0,
+                0.09417784214019775
+              ],
+              "actions_sha256": "afdd3fb9a2db63d231ebce426e3e8eb0ef53a3d90f5e15e1ce51a6807a9ef458",
+              "recovery_window": 10,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 88
+            },
+            "reset": {
+              "first_action": [
+                0.3124082088470459,
+                0.7757089138031006,
+                1.0,
+                0.2632080316543579
+              ],
+              "actions_sha256": "1e64537a4c612edec198187e9818327d26ad8f836383076aa8de995e40c317a9",
+              "recovery_window": 10,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 93
+            }
+          }
+        },
+        {
+          "seed": 440092,
+          "occluded_observation_sha256": "683d63eee20c1ec958ea26b4db9b2b48b76500ce9ae93eb19860e6c01c5c2ca3",
+          "signed_turn": -5.036592483520508e-06,
+          "food_delta": 0.0,
+          "negative": {
+            "preview_chemical": [
+              0.3448933959007263,
+              0.3193182349205017,
+              0.30402347445487976,
+              0.32731837034225464
+            ],
+            "retain": {
+              "first_action": [
+                0.42703112959861755,
+                0.9905288815498352,
+                1.0,
+                0.09443247318267822
+              ],
+              "actions_sha256": "2b4d91b58dd948277bb15d26e9564aea7e89179a344876ab8b73a2c150e4ec39",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 88
+            },
+            "reset": {
+              "first_action": [
+                0.3124082088470459,
+                0.7757089138031006,
+                1.0,
+                0.2632080316543579
+              ],
+              "actions_sha256": "f74cac2699e134641056164ebc63f09877579b9e53ad5511c4759d6275eb7596",
+              "recovery_window": null,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 95
+            }
+          },
+          "positive": {
+            "preview_chemical": [
+              0.3448933959007263,
+              0.32731837034225464,
+              0.30402347445487976,
+              0.3193182349205017
+            ],
+            "retain": {
+              "first_action": [
+                0.4268243908882141,
+                0.9905188083648682,
+                1.0,
+                0.09442904591560364
+              ],
+              "actions_sha256": "a66db6fae754892e7638da504d980f587f84134ed0f863683fcacd4122079fc5",
+              "recovery_window": 10,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 88
+            },
+            "reset": {
+              "first_action": [
+                0.3124082088470459,
+                0.7757089138031006,
+                1.0,
+                0.2632080316543579
+              ],
+              "actions_sha256": "1822f27321072ffb74e177085488b1f028979159aa58b6bcac04b30c911a3bae",
+              "recovery_window": 11,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 93
+            }
+          }
+        },
+        {
+          "seed": 440093,
+          "occluded_observation_sha256": "683d63eee20c1ec958ea26b4db9b2b48b76500ce9ae93eb19860e6c01c5c2ca3",
+          "signed_turn": -3.516674041748047e-06,
+          "food_delta": 0.0,
+          "negative": {
+            "preview_chemical": [
+              0.338242769241333,
+              0.3132500648498535,
+              0.2971169948577881,
+              0.31985732913017273
+            ],
+            "retain": {
+              "first_action": [
+                0.4275437295436859,
+                0.9906818270683289,
+                1.0,
+                0.09404927492141724
+              ],
+              "actions_sha256": "76e9ace44dcb60a1246cfb454a930d8a6bfb3934f45fc7b125f88b26260e45e1",
+              "recovery_window": 149,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 88
+            },
+            "reset": {
+              "first_action": [
+                0.3124082088470459,
+                0.7757089138031006,
+                1.0,
+                0.2632080316543579
+              ],
+              "actions_sha256": "f5c1090456cfd640ab62498e593e4f4748752ca9702ad3f181dd7cd31d9bd3c6",
+              "recovery_window": 210,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 95
+            }
+          },
+          "positive": {
+            "preview_chemical": [
+              0.338242769241333,
+              0.31985732913017273,
+              0.2971169948577881,
+              0.3132500648498535
+            ],
+            "retain": {
+              "first_action": [
+                0.42737796902656555,
+                0.9906747937202454,
+                1.0,
+                0.09404444694519043
+              ],
+              "actions_sha256": "b1256b565b1b97ed266573bdc1fcbe925ad2149a39f4937156bd0121491bc26d",
+              "recovery_window": 12,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 88
+            },
+            "reset": {
+              "first_action": [
+                0.3124082088470459,
+                0.7757089138031006,
+                1.0,
+                0.2632080316543579
+              ],
+              "actions_sha256": "233808a810c029d6e20819343260db166086719d9efe70bc74a23b06f253b6cc",
+              "recovery_window": 12,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 93
+            }
+          }
+        },
+        {
+          "seed": 440094,
+          "occluded_observation_sha256": "683d63eee20c1ec958ea26b4db9b2b48b76500ce9ae93eb19860e6c01c5c2ca3",
+          "signed_turn": -3.606081008911133e-06,
+          "food_delta": 0.0,
+          "negative": {
+            "preview_chemical": [
+              0.3412169814109802,
+              0.3163468539714813,
+              0.3000355064868927,
+              0.3226039409637451
+            ],
+            "retain": {
+              "first_action": [
+                0.4273078739643097,
+                0.9906152486801147,
+                1.0,
+                0.09421569854021072
+              ],
+              "actions_sha256": "6c7f0a4df8ddfe0093022e1dab541ed509248546eb487d62d60e8476f1ff8661",
+              "recovery_window": 148,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 88
+            },
+            "reset": {
+              "first_action": [
+                0.3124082088470459,
+                0.7757089138031006,
+                1.0,
+                0.2632080316543579
+              ],
+              "actions_sha256": "625499453fc7576ebc510a09bde9b4461040440194fa26f569dbd0989a1302c9",
+              "recovery_window": 210,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 95
+            }
+          },
+          "positive": {
+            "preview_chemical": [
+              0.3412169814109802,
+              0.3226039409637451,
+              0.3000355064868927,
+              0.3163468539714813
+            ],
+            "retain": {
+              "first_action": [
+                0.42714884877204895,
+                0.9906080365180969,
+                1.0,
+                0.09421195834875107
+              ],
+              "actions_sha256": "f78dd2a8c12caaf62ce2a98d170ba1c9058e9d93a6ba61ca91bd31bb08f2fc2b",
+              "recovery_window": 12,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 88
+            },
+            "reset": {
+              "first_action": [
+                0.3124082088470459,
+                0.7757089138031006,
+                1.0,
+                0.2632080316543579
+              ],
+              "actions_sha256": "f64157396b177876b4234bfb1ba6d91de18686f49bd4f894c157c788c9ead905",
+              "recovery_window": 13,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 93
+            }
+          }
+        }
+      ]
+    },
+    {
+      "model": "hybrid-303",
+      "architecture": "hybrid",
+      "training_seed": 303,
+      "weights_sha256": "0005e77440636b190e7fca94a0542bc846961f2414d1af05cc4d4e3d884316a7",
+      "pairs": [
+        {
+          "seed": 440091,
+          "occluded_observation_sha256": "683d63eee20c1ec958ea26b4db9b2b48b76500ce9ae93eb19860e6c01c5c2ca3",
+          "signed_turn": 9.149312973022461e-06,
+          "food_delta": 0.0,
+          "negative": {
+            "preview_chemical": [
+              0.3405188322067261,
+              0.3148674964904785,
+              0.2997039556503296,
+              0.3231421411037445
+            ],
+            "retain": {
+              "first_action": [
+                0.4404582977294922,
+                0.9917813539505005,
+                1.0,
+                0.4433555603027344
+              ],
+              "actions_sha256": "6860e5daccd9ae5389acdf2fd9984caf696068b548b55d104297271de7f9442f",
+              "recovery_window": 58,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 58
+            },
+            "reset": {
+              "first_action": [
+                0.3473803699016571,
+                0.85626620054245,
+                1.0,
+                0.5006837248802185
+              ],
+              "actions_sha256": "f88736d72923f7595aeef63ac03013015b9adbefb1102b8357157d721e3f0c66",
+              "recovery_window": 57,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 63
+            }
+          },
+          "positive": {
+            "preview_chemical": [
+              0.3405188322067261,
+              0.3231421411037445,
+              0.2997039556503296,
+              0.3148674964904785
+            ],
+            "retain": {
+              "first_action": [
+                0.44044768810272217,
+                0.9917996525764465,
+                1.0,
+                0.44375067949295044
+              ],
+              "actions_sha256": "196ca1f305a035b8939a701c01594450210c1f594644bbca9273c855602a9bb3",
+              "recovery_window": 9,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 58
+            },
+            "reset": {
+              "first_action": [
+                0.3473803699016571,
+                0.85626620054245,
+                1.0,
+                0.5006837248802185
+              ],
+              "actions_sha256": "30fa2f87bf3576bb36b4e8e9c97da3d173b74077bf6e854dcdaab85d25ac0d6d",
+              "recovery_window": 9,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 63
+            }
+          }
+        },
+        {
+          "seed": 440092,
+          "occluded_observation_sha256": "683d63eee20c1ec958ea26b4db9b2b48b76500ce9ae93eb19860e6c01c5c2ca3",
+          "signed_turn": 8.791685104370117e-06,
+          "food_delta": 0.0,
+          "negative": {
+            "preview_chemical": [
+              0.3448933959007263,
+              0.3193182349205017,
+              0.30402347445487976,
+              0.32731837034225464
+            ],
+            "retain": {
+              "first_action": [
+                0.4404515027999878,
+                0.9918182492256165,
+                1.0,
+                0.44406500458717346
+              ],
+              "actions_sha256": "3d1750a82d19b970b0c51e47a7ff115ebc1f8497f1015c11a8f6a325e0e03f6c",
+              "recovery_window": 59,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 58
+            },
+            "reset": {
+              "first_action": [
+                0.3473803699016571,
+                0.85626620054245,
+                1.0,
+                0.5006837248802185
+              ],
+              "actions_sha256": "e765a150c7253e3575fa2ec8cf06754558698df31116b7b169638689e52a6296",
+              "recovery_window": 58,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 63
+            }
+          },
+          "positive": {
+            "preview_chemical": [
+              0.3448933959007263,
+              0.32731837034225464,
+              0.30402347445487976,
+              0.3193182349205017
+            ],
+            "retain": {
+              "first_action": [
+                0.440440833568573,
+                0.9918358325958252,
+                1.0,
+                0.4444490969181061
+              ],
+              "actions_sha256": "c1d455bca0982ecadf1db13e7425946b880514148e1e697293cff24fc22dac57",
+              "recovery_window": 9,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 58
+            },
+            "reset": {
+              "first_action": [
+                0.3473803699016571,
+                0.85626620054245,
+                1.0,
+                0.5006837248802185
+              ],
+              "actions_sha256": "c9584ab84257125b6762ea6216d8109964f96bee444b41fb35a8a80a3be76027",
+              "recovery_window": 10,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 63
+            }
+          }
+        },
+        {
+          "seed": 440093,
+          "occluded_observation_sha256": "683d63eee20c1ec958ea26b4db9b2b48b76500ce9ae93eb19860e6c01c5c2ca3",
+          "signed_turn": 7.361173629760742e-06,
+          "food_delta": 0.0,
+          "negative": {
+            "preview_chemical": [
+              0.338242769241333,
+              0.3132500648498535,
+              0.2971169948577881,
+              0.31985732913017273
+            ],
+            "retain": {
+              "first_action": [
+                0.4404601752758026,
+                0.9917630553245544,
+                1.0,
+                0.44301941990852356
+              ],
+              "actions_sha256": "02a976cd9f65ec666946b3eb5a71791a252ec1f24892edad618bdea6ab630818",
+              "recovery_window": 22,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 58
+            },
+            "reset": {
+              "first_action": [
+                0.3473803699016571,
+                0.85626620054245,
+                1.0,
+                0.5006837248802185
+              ],
+              "actions_sha256": "3477d0e54af4e5d0b20aaafc9f4c239e1e58a9c65c82d32f61481897bbedc7ef",
+              "recovery_window": 23,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 63
+            }
+          },
+          "positive": {
+            "preview_chemical": [
+              0.338242769241333,
+              0.31985732913017273,
+              0.2971169948577881,
+              0.3132500648498535
+            ],
+            "retain": {
+              "first_action": [
+                0.44045186042785645,
+                0.991777777671814,
+                1.0,
+                0.44333404302597046
+              ],
+              "actions_sha256": "eb174bd38ebdce8c416d25188c6213c62d6a9fc7ee555fe50ac7d73f4a69d454",
+              "recovery_window": 11,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 58
+            },
+            "reset": {
+              "first_action": [
+                0.3473803699016571,
+                0.85626620054245,
+                1.0,
+                0.5006837248802185
+              ],
+              "actions_sha256": "567e5fde761b64b843a356562c9cac600a259f493a9d319c502cddf28b34bde7",
+              "recovery_window": 11,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 63
+            }
+          }
+        },
+        {
+          "seed": 440094,
+          "occluded_observation_sha256": "683d63eee20c1ec958ea26b4db9b2b48b76500ce9ae93eb19860e6c01c5c2ca3",
+          "signed_turn": 6.943941116333008e-06,
+          "food_delta": 0.0,
+          "negative": {
+            "preview_chemical": [
+              0.3412169814109802,
+              0.3163468539714813,
+              0.3000355064868927,
+              0.3226039409637451
+            ],
+            "retain": {
+              "first_action": [
+                0.44045576453208923,
+                0.991788387298584,
+                1.0,
+                0.4435032308101654
+              ],
+              "actions_sha256": "d2ade475d03e0396c580fe731cb03b206557599ab1319f8d2fa8c81891b6a9be",
+              "recovery_window": 22,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 59
+            },
+            "reset": {
+              "first_action": [
+                0.3473803699016571,
+                0.85626620054245,
+                1.0,
+                0.5006837248802185
+              ],
+              "actions_sha256": "ac6ceac74a0d9b3c20fa03d1227f79089009c56d45b545b6c2f2ae9d2c22f60b",
+              "recovery_window": 23,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 63
+            }
+          },
+          "positive": {
+            "preview_chemical": [
+              0.3412169814109802,
+              0.3226039409637451,
+              0.3000355064868927,
+              0.3163468539714813
+            ],
+            "retain": {
+              "first_action": [
+                0.44044768810272217,
+                0.9918022751808167,
+                1.0,
+                0.44380223751068115
+              ],
+              "actions_sha256": "f51ddd3ce5676cbf091901dde555d20c8742ce1865a56f846382c7d83e67ba33",
+              "recovery_window": 11,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 58
+            },
+            "reset": {
+              "first_action": [
+                0.3473803699016571,
+                0.85626620054245,
+                1.0,
+                0.5006837248802185
+              ],
+              "actions_sha256": "fc9deef4795d80d0563fe38e26440e976af791b4b2fc7a870d00b261a5719f88",
+              "recovery_window": 11,
+              "first_intake_window": null,
+              "food": 0.0,
+              "collisions": 0,
+              "reflex_windows": 63
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

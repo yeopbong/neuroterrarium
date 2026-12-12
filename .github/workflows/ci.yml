@@ -40,13 +40,13 @@ jobs:
           .venv/bin/python -m pip install '.[test]' ruff==0.16.7 build==1.6.1 httpx==0.28.1
       - name: Lint and core tests
         run: |
-          .venv/bin/python -m ruff check src scripts tests --select F,E9
-          .venv/bin/python -m pytest -q --junitxml=ci-results/core.xml
+          .venv/bin/python -m ruff check src scripts tests experiments --select F,E9
+          .venv/bin/python -m pytest -q tests experiments --junitxml=ci-results/core.xml
       - name: Type-check and build browser application
         working-directory: web
         run: |
           npx --yes pnpm@11.19.0 install --frozen-lockfile --ignore-scripts
-          node --test test-verify-replay.mjs ../scripts/test-release-gate.mjs
+          node --test test-verify-replay.mjs test-canvas-lifecycle.mjs test-tracking.mjs ../scripts/test-release-gate.mjs
           npx --yes pnpm@11.19.0 run build
           node verify-replay.mjs
       - name: Download and verify the complete v783 profile
@@ -56,6 +56,8 @@ jobs:
       - name: Real full-graph and nine-model integration
         run: |
           .venv/bin/python -m neuroterrarium validate --data-dir data --models artifacts/models --output ci-results/runtime
+          .venv/bin/python experiments/projection/probe.py --check --data-dir data --output ci-results/projection
+          .venv/bin/python experiments/olfaction/probe.py --check --data-dir data
           PYTHONPATH=src .venv/bin/python scripts/neural_gate.py --data-dir data --output ci-results/neural --duration 0.5 --reference
       - name: Build and verify installed wheel from a clean location
         run: |

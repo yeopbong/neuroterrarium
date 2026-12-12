@@ -1,7 +1,6 @@
 name: Publish recorded playground
 on:
-  release:
-    types: [published]
+  # Deploy from the protected environment's allowed default branch.
   workflow_dispatch:
     inputs:
       release_tag:
@@ -46,7 +45,7 @@ jobs:
         working-directory: web
         run: |
           npx --yes pnpm@11.19.0 install --frozen-lockfile --ignore-scripts
-          node --test test-verify-replay.mjs ../scripts/test-release-gate.mjs
+          node --test test-verify-replay.mjs test-canvas-lifecycle.mjs test-tracking.mjs ../scripts/test-release-gate.mjs
           npx --yes pnpm@11.19.0 run build
           node verify-replay.mjs
       - uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4

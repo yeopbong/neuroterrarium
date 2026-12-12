@@ -1,0 +1,32 @@
+#tracking { margin: 13px 0; max-width: 420px; font-variant-numeric: tabular-nums; }
+.heading-card {
+  display: grid;
+  grid-template-columns: 84px minmax(0,1fr) auto;
+  align-items: center;
+  column-gap: 7px;
+  padding: 8px 10px 8px 4px;
+  border-radius: 12px;
+  background: #10201a;
+  border: 1px solid #30473a;
+}
+.heading-card svg { width: 100%; display: block; grid-row: 1 / 3; }
+.heading-card .reading { font-size: 11px; line-height: 1.55; }
+#heading-value { font: 22px/1.2 Georgia,serif; color: #f7eabe; }
+.heading-card small, #trail-caption { font-size: 10px; color: #a6bfaf; }
+.heading-card small { display: block; }
+#trail-caption { grid-column: 2 / 4; margin-top: 4px; }
+#trail-toggle { font-size: 11px; border-radius: 16px; padding: 5px 9px; align-self: start; margin-top: 3px; }
+#pair { padding: 2px 0 5px; }
+#pair h2 { margin: 12px 0 4px; }
+#separation { font-size: 11px; color: #b8cfbf; margin-bottom: 6px; }
+#pair table { width: 100%; border-collapse: collapse; font-size: 11px; }
+#pair td, #pair th { border-top: 1px solid #2a4034; padding: 5px 2px; text-align: right; }
+#pair th { color: #b3c6b8; font-weight: 400; }
+#pair th:first-child { text-align: left; }
+#pair thead th:nth-child(2) { color: #ffeaaf; }
+#pair thead th:nth-child(3) { color: #b5f2f4; }
+#pair td:last-child { color: #e6e6cb; }
+@media(max-width:1000px) {
+  .heading-card { grid-template-columns:76px minmax(0,1fr) auto; column-gap:5px; padding-right:6px; }
+  #pair table { font-size:10px; }
+}

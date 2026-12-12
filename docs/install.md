@@ -103,14 +103,14 @@ revision are recorded in `scripts/build_package.py`; wheel and license hashes
 are recorded during preparation. The package keeps dependency license texts and
 uses a relative launcher, without a system Python prerequisite.
 
-The assembled archive was tested on **macOS 26.6.2, Apple M2 arm64, with 16 GiB
+The 0.1.1 archive was tested on **macOS 27.2.1, Apple M2 arm64, with 16 GiB
 memory**, using the CPU neural backend. Its bundled interpreter and 40 pinned
 dependencies require no system Python installation. Clean extraction, actual
 full-graph and nine-policy execution, local HTTP resources, native-library
 locations and the launcher after relocation all passed in paths containing
 spaces and non-ASCII characters. A separate clean wheel installation passed its
 eight required checks. Archive-specific hashes and logs accompany the
-[release evidence](https://github.com/yeopbong/neuroterrarium/releases/download/v0.1.0/release-evidence-v1.tar.gz). This is the tested installation platform; the
+[release evidence](https://github.com/yeopbong/neuroterrarium/releases/download/v0.1.1/release-evidence-v1.tar.gz). This is the tested installation platform. The
 bundle is unsigned and not notarized.
 
 `scripts/build_package.py prepare` is the only packaging operation that downloads
