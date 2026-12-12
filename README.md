@@ -10,7 +10,7 @@ Place food, move a visual stimulus, draw an obstacle, inspect an individual's ac
 
 ## Run locally
 
-Download the macOS arm64 installation archive from Releases and unpack it into a writable folder. It includes Python, dependencies and all nine trained models. Prepare the public neural data once:
+Download the macOS arm64 archive from Releases and unpack it into a writable folder. It includes Python and all nine trained models. Run this once to download and verify PyTorch from PyPI and prepare the public neural data.
 
 ```sh
 ./neuroterrarium data fetch

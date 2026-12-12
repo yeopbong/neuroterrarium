@@ -97,6 +97,17 @@ validation output directory is new, so previous evidence is retained.
 
 ## Portable macOS packaging
 
+The macOS downloads for 0.1.0 and 0.1.1 use packaging revision 2. The first
+`./neuroterrarium data fetch` downloads the PyTorch 2.14.0 wheel from PyPI
+(127,303,200 bytes) in addition to the v783 files. It checks the wheel and
+its installed files against the pinned SHA-256 hashes. See `SETUP.txt` to use
+a local copy of the wheel. Once prepared, the application runs offline.
+
+Repeat the preparation command to resume an interrupted transfer. To restart
+an incomplete wheel download from scratch, use
+`./python/bin/python3.12 -I -B runtime_setup.py --restart` in the unpacked
+folder, then run `./neuroterrarium data fetch` again.
+
 The packaging recipe uses the fixed CPython 3.12.14 arm64 standalone distribution
 and the project's exact dependency wheels. The Python archive checksum and source
 revision are recorded in `scripts/build_package.py`; wheel and license hashes
@@ -154,7 +165,10 @@ extraction, the installed file inventory, the actual complete graph and nine
 policies with outbound Python networking denied, local HTTP and JavaScript
 resources, native library locations, and the launcher after relocation. Its
 `portable-check.v1` result can pass only after every required command completes.
-Use the recorded archive checksum to match these results to the downloaded bytes.
+Check the current download against the release's `SHA256SUMS`. The original
+validation used the complete archive built by `scripts/build_package.py`.
+The release evidence README explains how to reproduce that archive from the
+current download and the pinned wheel for a byte-for-byte check.
 
 ## Reproducible CPU checks
 
